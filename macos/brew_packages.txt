@@ -3,3 +3,5 @@ brew install aom autoconf automake awscli bat brotli ca-certificates cairo cffi 
 
 # Installed Homebrew Casks
 brew install --cask alt-tab displaylink font-monaspace ghostty git-credential-manager insomnia iterm2 logi-options+ rectangle runjs setapp slack visual-studio-code vlc zoom 
+
+# This would be deleted afterwards
