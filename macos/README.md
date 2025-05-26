@@ -17,22 +17,13 @@ This will take care of installing homebrew and making everything available. Make
 
 Now that Homebrew is installed, let's install the **casks** *(applications)* and **formulae** *(extensions)* 
 
-Casks ([Link to file](https://github.com/nathan-hyan/config-files/blob/main/macos/brew-casks)): 
-
-    curl -L raw.githubusercontent.com/nathan-hyan/config-files/refs/heads/main/macos/brew-casks -o casks && xargs brew install < casks
-
-Formulae ([Link to file](https://github.com/nathan-hyan/config-files/blob/main/macos/brew-formulae)): 
-
-    curl -L raw.githubusercontent.com/nathan-hyan/config-files/refs/heads/main/macos/brew-formulae -o formulae && xargs brew install < formulae
+    brew bundle --file=./Brewfile
 
 ### 3. Adding future casks / formulae to install list:
 
 If there are any new casks or formulae that needs to be added to the list, first find it with the following command in the terminal:
 
-    ./export_brew_packages.sh
-
-This script will export the list of installed casks and formulae to a file called `brew_packages.txt`.
-
+    brew bundle dump --describe --file=./Brewfile
 
 ## Oh My Zsh!
 
